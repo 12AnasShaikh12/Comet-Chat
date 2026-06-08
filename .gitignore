@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# Build output
+/build
+/dist
+.next/
+out/
+
+# React specific
+.DS_Store
+*.log
+coverage/
+coverage.json
+
+# Node modules and cache
+.cache/
+.parcel-cache/
+.temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug.log
+
+# Testing
+/coverage
+.nyc_output/
+
+# Production secrets
+*.pem
+*.key
+*.crt
+.secrets/
+.secret/
+
+# Temp files
+.tmp
+.temp
+*.tmp
+*.temp
+
+# ESLint cache
+.eslintcache
+
+# Environment specific
+.env.*.local
+.env.*.private
+
+# Docker (if using)
+.dockerignore
+Dockerfile.dev
+
+# React build cache
+.eslintcache
+.stylelintcache

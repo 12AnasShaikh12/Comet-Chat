@@ -1,0 +1,124 @@
+@import url("@cometchat/chat-uikit-react/css-variables.css");
+
+.chat-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #f8f4ee 0%, #efe8df 45%, #e9e1d7 100%);
+  color: #1e1b16;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 32px 40px 16px;
+}
+
+.chat-header h1 {
+  margin: 6px 0 0;
+  font-size: 34px;
+  letter-spacing: -0.6px;
+}
+
+.chat-header__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2.6px;
+  font-size: 11px;
+  margin: 0 0 6px;
+  color: #6a5b4f;
+}
+
+.chat-header__subtext {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #6a5b4f;
+}
+
+.chat-header__subtext span {
+  font-weight: 600;
+  color: #1e1b16;
+}
+
+.conversations-with-messages {
+  flex: 1;
+  display: flex;
+  border-top: 1px solid #d9d0c5;
+  background: #f7f3ee;
+  min-height: 0;
+}
+
+.conversations-wrapper {
+  width: 360px;
+  min-width: 280px;
+  background: #fffaf3;
+  border-right: 1px solid #e2d8cd;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.conversations-wrapper > .cometchat {
+  height: 100%;
+  overflow: hidden;
+}
+
+.messages-wrapper {
+  flex: 1;
+  background: #fffdf9;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.empty-conversation {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4efe8;
+  color: #6f6156;
+  font-size: 16px;
+}
+
+.chat-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #f8f4ee 0%, #efe8df 55%, #e9e1d7 100%);
+  color: #1e1b16;
+}
+
+.chat-loading__card {
+  background: #fffaf3;
+  padding: 28px 32px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(33, 27, 20, 0.12);
+  min-width: 280px;
+}
+
+.chat-loading__card--error {
+  border: 1px solid #e3b8a7;
+  background: #fff1ed;
+}
+
+.chat-loading__subtext {
+  margin: 8px 0 0;
+  color: #7a6a5d;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .chat-header {
+    padding: 24px 20px 12px;
+  }
+
+  .conversations-with-messages {
+    flex-direction: column;
+  }
+
+  .conversations-wrapper {
+    width: 100%;
+    min-height: 320px;
+    border-right: none;
+    border-bottom: 1px solid #e2d8cd;
+  }
+}
